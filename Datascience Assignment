@@ -1,0 +1,44 @@
+# Q1
+a = 20
+b = 5
+result = a / b
+print(result)
+
+# Q2
+name = "Ali"  # apna naam likh sakte ho
+print(name)
+print(name.lower())
+
+# Q3
+text = "hello world from python"
+print(text.title())
+
+# Q4
+x = 10
+y = 3
+print(x % y)
+
+# Q5
+text = "PYTHON"
+print(text.lower())
+
+# Q6
+text = "data science"
+print(len(text))
+
+# Q7
+num = 7
+print(num ** 2)
+
+# Q8
+text = "hello"
+print(text * 3)
+
+# Q9
+a = 15
+b = 10
+print(a > b)
+
+# Q10
+text = "i love python programming"
+print(text.capitalize())
